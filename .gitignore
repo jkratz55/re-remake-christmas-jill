@@ -1,0 +1,24 @@
+# Retail archives, generated packages and local projects
+*.arc
+*.blend
+*.blend[0-9]*
+*.ini
+*.bak
+*.zip
+*.exe
+*.dll
+*.log
+/src/Originals/
+/src/Package/
+/src/StaticHoodie/
+/src/Details/
+/src/*.png
+/src/manifest.json
+/src/gait_manifest.json
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

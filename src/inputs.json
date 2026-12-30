@@ -1,0 +1,60 @@
+{
+  "pl01.arc": {
+    "original": "e62f5263efd2837546b126672e8b16e7fad81eecb213500c5c7bea580f28148d"
+  },
+  "ep01.arc": {
+    "original": "d8393bd13f55de7b8f929d6246434c7308e30075f8efb69633a9c369d3c4ad2e"
+  },
+  "wep11.arc": {
+    "original": "bb871e7cc9c22e1f28a98d99d68f05bb39df8f44917eebfc71259a1f14d65b52",
+    "motion": "motion\\pl\\pl01\\pl01_2w01"
+  },
+  "wep12.arc": {
+    "original": "2aefd27a7952392a5deab068d66caf5bd672cac9234f6f90ad6219ef7644bc09",
+    "motion": "motion\\pl\\pl01\\pl01_2w02"
+  },
+  "wep13.arc": {
+    "original": "cb90bcc8addc482b0466dfea921474128eca647afa693e0159a8968e8ec81d96",
+    "motion": "motion\\pl\\pl01\\pl01_2w03"
+  },
+  "wep14.arc": {
+    "original": "3f003983aa018d080112f1b420b100d737ae79e1d71803828437372672b092af",
+    "motion": "motion\\pl\\pl01\\pl01_2w04"
+  },
+  "wep16.arc": {
+    "original": "ad4b3b789f983c770f520fca154b4f5ecf6089a3fbb4900ce1927d8444836336",
+    "motion": "motion\\pl\\pl01\\pl01_2w06"
+  },
+  "wep17.arc": {
+    "original": "9f9dbaa4b053d64b6db12aada8a12050f7e27d7f371aad442e6f6951f178b3bf",
+    "motion": "motion\\pl\\pl01\\pl01_2w07"
+  },
+  "wep18.arc": {
+    "original": "106c76c152a806ab0b36071e7099ba3e92ef9d06c6a99f19ac36aa3f4a0e811a",
+    "motion": "motion\\pl\\pl01\\pl01_2w04"
+  },
+  "wep19.arc": {
+    "original": "0ba5dfd12e2246ac28b6d8c259eebaec912fdcb9527a5b4ac42c3e9d2c45bd37",
+    "motion": "motion\\pl\\pl01\\pl01_2w19"
+  },
+  "wep19a.arc": {
+    "original": "a250604e4dbdfc8a0a5d190fb5fa42a6344d7c47c6bdaaa7b51a84b9c44af737",
+    "motion": "motion\\pl\\pl01\\pl01_2w19"
+  },
+  "wep19f.arc": {
+    "original": "d45bd1e427d8a27111bd928bc5957b517f4cf8a4f34808b470aec4a3b9ef1ed5",
+    "motion": "motion\\pl\\pl01\\pl01_2w19"
+  },
+  "wep1a.arc": {
+    "original": "fc5a191e8a9ff8f183082ccb6f361935e14306f49e00ec185716fb4107171091",
+    "motion": "motion\\pl\\pl01\\pl01_2w02"
+  },
+  "wep1b.arc": {
+    "original": "2b885a65ef4c0af83a072fba9646af1fef3bf716d0b8b2f0db2195fc781824da",
+    "motion": "motion\\pl\\pl01\\pl01_2w02"
+  },
+  "wep1c.arc": {
+    "original": "cb90bcc8addc482b0466dfea921474128eca647afa693e0159a8968e8ec81d96",
+    "motion": "motion\\pl\\pl01\\pl01_2w03"
+  }
+}
